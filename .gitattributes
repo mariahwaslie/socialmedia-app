@@ -1,0 +1,2 @@
+# Django templates are counted as part of the app, not as the main language
+*.html linguist-detectable=false
